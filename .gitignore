@@ -1,0 +1,29 @@
+# ---- 生成物（可随时删除重建）----
+lint/*.md
+report-*.md
+
+# ---- 本地私有配置（不入库；共享配置写 *.example.json）----
+doctor.config.json
+
+# ---- 备份件 ----
+*.bak
+*.bak-*
+*.orig
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- 明确禁止入库的敏感件（防御性：万一有人误放）----
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
