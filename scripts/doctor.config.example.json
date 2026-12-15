@@ -1,0 +1,30 @@
+{
+  "_说明": "doctor.py 配置示例。复制为 doctor.config.json（已 gitignore）后按本库实际调整；所有键都可省略，省略时用 doctor.py 内置默认值。",
+
+  "domains": ["people", "machine", "shared"],
+  "hub_files": ["README.md", "registry.md", "log.md"],
+  "skip_dirs": ["lint", ".git"],
+  "snapshot_dirs": ["research"],
+  "snapshot_files": ["log.md"],
+
+  "frontmatter_required": ["owner", "domain", "type", "access", "created", "updated"],
+  "machine_dir": "machine",
+  "verified_max_age": 30,
+  "verified_exempt": ["quality-review"],
+  "review_max_age": 14,
+
+  "conflict_words": ["未裁决", "待裁决", "CONFLICT"],
+  "conflict_exempt": ["无未裁决", "[PASS]", "review_needed", "超期未裁决"],
+  "orphan_exempt": ["README", "index", "sources-map"],
+
+  "pointer_placeholders": ["<", ">", "*", "slug", "YYYY", "MM-DD", "NN", "..."],
+
+  "_mirrors说明": "镜像一致性检查。mirror/authority 可为绝对路径或相对 root 的路径；optional=true 时目录不存在不算 FAIL。",
+  "mirrors": [
+    {
+      "mirror": "<镜像目录相对 root，例如 wiki/memory>",
+      "authority": "<权威目录，可为库外绝对路径>",
+      "optional": true
+    }
+  ]
+}
